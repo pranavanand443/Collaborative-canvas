@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f4f6f8;
+  overflow: hidden;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* ===== TOOLBAR ===== */
+
+#toolbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  background: white;
+  padding: 12px 16px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  z-index: 10;
+}
+
+/* Groups */
+
+.tool-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Labels */
+
+.tool-group label {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Buttons */
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+/* Tool buttons */
+
+.tool {
+  background: #f0f2f5;
+  color: #333;
+}
+
+.tool:hover {
+  background: #e2e6ea;
+}
+
+.tool.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Action buttons */
+
+.action {
+  background: #111827;
+  color: white;
+}
+
+.action:hover {
+  background: #1f2937;
+}
+
+/* Inputs */
+
+input[type="color"] {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  cursor: pointer;
+}
+
+/* Users indicator */
+
+#users {
+  font-size: 13px;
+  color: #444;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+/* ===== CANVAS ===== */
+
+canvas {
+  position: absolute;
+  inset: 0;
+}

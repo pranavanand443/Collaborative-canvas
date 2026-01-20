@@ -1,0 +1,33 @@
+<body>
+  <div id="app">
+    <div id="toolbar">
+      <div class="tool-group">
+        <button id="brush" class="tool active">🖌 Brush</button>
+        <button id="eraser" class="tool">🧽 Eraser</button>
+      </div>
+
+      <div class="tool-group">
+        <label>Color</label>
+        <input type="color" id="colorPicker" />
+      </div>
+
+      <div class="tool-group">
+        <label>Size</label>
+        <input type="range" id="strokeWidth" min="1" max="20" value="4" />
+      </div>
+
+      <div class="tool-group">
+        <button id="undo" class="action">↶ Undo</button>
+        <button id="redo" class="action">↷ Redo</button>
+      </div>
+
+      <div id="users"></div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+
